@@ -1,9 +1,13 @@
 <?php 
 /**
- * Plugin Name: Create And Assign Categories For Pages
- * Plugin URI: http://jobdeoz.com/
+ * Plugin Name: Create And Assign Categories For Pages (Afterware maintained)
+ * Plugin URI: https://afterware.io/plugins/create-and-assign-categories-for-pages
  * Description: This plugin will help you to create the new category for your wordpress pages. You can assign those categories to your pages. With that, you can get your wordpress pages with the help of specific category. This will save your time from custom coding.
- * Version: 1.2.1
+ * Version: 1.2.1.1
+ * Afterware Changes: Modified by Afterware on 2026-11-17.
+ * Update URI: https://updates.afterware.io/create-and-assign-categories-for-pages
+ * Requires at least: 6.8.3
+ * Requires PHP: 8.3.28
  * Author: Sandeep Singh
  * Author URI: https://profiles.wordpress.org/sandeepsinghhdp
  * License: GPLv2+

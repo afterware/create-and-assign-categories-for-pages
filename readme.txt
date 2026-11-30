@@ -1,13 +1,16 @@
 === Create And Assign Categories For Pages ===
+Requires PHP: 8.3.28
 Contributors: sandeepsinghhdp
 Tags: add category, add category to wordpress page, page archive, assign category, category in page, get page by category, page, category, tag in page, pages.  
-Requires at least: 5.3
-Tested up to: 6.4.2
-Stable tag: 1.2.1
+Requires at least: 6.8.3
+Tested up to: 7.1.5
+Stable tag: 1.2.1.1
 
 Easily create/add post Categories to your Wordpress Pages
 
 == Description ==
+
+Afterware updated this readme on 2026-11-17. This is an independent Afterware-maintained fork. It is not endorsed by or affiliated with the original author.
 This plugin will help you to create the new category for your wordpress pages. You can assign those categories to your pages.
 
 With that, you can get your wordpress pages with the help of specific category. 
@@ -47,16 +50,6 @@ This section describes how to install the plugin and get it working.
 4. You can now add Categories to the Pages just like you do it for your Posts.
 5. Now you can get the pages with specific category with the help of query post/wp_query.
 6. Enjoy.
-
-
-== Screenshots ==
-
-1. screenshot-1.png
-
-2. screenshot-2.png
-
-3. screenshot-3.png
- 
 
 
 == Frequently Asked Questions ==
